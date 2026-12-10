@@ -33,4 +33,5 @@ TryParse удобен для обычной ожидаемой проверки 
 
 ## Результат
 
-![Результат программы]![alt text](image.png)
+![Результат программы]!<img width="657" height="602" alt="image" src="https://github.com/user-attachments/assets/4ce4bb1c-8466-4ad3-a8e6-71c3bee49591" />
+
