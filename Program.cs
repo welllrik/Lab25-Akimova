@@ -1,6 +1,7 @@
 ﻿using System.Collections.Generic;
 
-int count = ReadCount();
+int count = ReadIntInRange("Сколько результатов сохранить (0–10): ", 0, 10);
+
 List<int> scores = new List<int>();
 int errors = 0;
 
@@ -96,4 +97,26 @@ int SumScores(List<int> scores)
     }
 
     return sum;
+}
+
+
+int ReadIntInRange(string prompt, int min, int max)
+{
+    if (min > max)
+    {
+        throw new ArgumentException("Минимум не может быть больше максимума");
+    }
+
+    while (true)
+    {
+        Console.Write(prompt);
+        string input = Console.ReadLine() ?? "";
+
+        if (int.TryParse(input, out int value) && value >= min && value <= max)
+        {
+            return value;
+        }
+
+        Console.WriteLine($"Введите целое число от {min} до {max}");
+    }
 }
